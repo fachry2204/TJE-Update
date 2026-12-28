@@ -1,19 +1,17 @@
 {
- "nomor": 12,
- "nama": "0.12",
+ "nomor": 13,
+ "nama": "0.13",
  "baru": [
-  "Pendaftaran pemain sebelum main pertama",
-  "Copet baru yang lebih nyata, khusus untuk copet",
-  "Kurir datang dua kali sehari dan menyapa",
-  "Misi stok selesai begitu barang dipesan",
-  "Stok kartu habis: penumpang menunggu dulu, lalu pulang"
+  "Windows, Android, dan iOS tersambung ke server Bang TIJE",
+  "Pesan, hadiah uang, dan harga dari pengelola langsung masuk ke game",
+  "Nama, kota, dan kemajuan main terlihat pengelola game"
  ],
- "ukuran": 73057228,
- "sha256": "4fd748decb181e392ad708fcbee07666d4af95e900bc4a59b494574dca000208",
- "iv": "82bd43acdcb2e6ff7de5542c615608a4",
+ "ukuran": 73061028,
+ "sha256": "61832c96d84143f734de3e0370a8c75044e4731333209adae945910ef00208cc",
+ "iv": "e0db8b55204adbd5fc1b24fff991adb6",
  "berkas": [
-  "BangTIJE-0.12-android-0.bin",
-  "BangTIJE-0.12-android-1.bin"
+  "BangTIJE-0.13-android-0.bin",
+  "BangTIJE-0.13-android-1.bin"
  ],
- "cap": "566371fb2db129b36ab99219aea1acbc803a7243ade8975d9435638d08d5ced1"
+ "cap": "16a601657cf5435deaac5cb2b38edd201cf539d6908a1858369884b7417ea14a"
 }

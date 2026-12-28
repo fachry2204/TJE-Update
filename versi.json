@@ -1,26 +1,24 @@
 {
- "nomor": 12,
- "nama": "0.12",
+ "nomor": 13,
+ "nama": "0.13",
  "baru": [
-  "Pendaftaran pemain sebelum main pertama",
-  "Copet baru yang lebih nyata, khusus untuk copet",
-  "Kurir datang dua kali sehari dan menyapa",
-  "Misi stok selesai begitu barang dipesan",
-  "Stok kartu habis: penumpang menunggu dulu, lalu pulang"
+  "Windows, Android, dan iOS tersambung ke server Bang TIJE",
+  "Pesan, hadiah uang, dan harga dari pengelola langsung masuk ke game",
+  "Nama, kota, dan kemajuan main terlihat pengelola game"
  ],
- "ukuran": 344823716,
- "sha256": "96113064e0823d0e3f42f46fc2892fb07e719edac93afb7cf3d72edc877f0979",
- "iv": "c893671626a5b37daf75caa46a80f9d6",
+ "ukuran": 344827516,
+ "sha256": "fd73e33238692f3b21e696c2b2ed86dbe721d3a7c86e64b43d4d312ef12d1fd8",
+ "iv": "2bdbbf6ccc585a975acec1c3b90b1cba",
  "berkas": [
-  "BangTIJE-0.12-0.bin",
-  "BangTIJE-0.12-1.bin",
-  "BangTIJE-0.12-2.bin",
-  "BangTIJE-0.12-3.bin",
-  "BangTIJE-0.12-4.bin",
-  "BangTIJE-0.12-5.bin",
-  "BangTIJE-0.12-6.bin",
-  "BangTIJE-0.12-7.bin",
-  "BangTIJE-0.12-8.bin"
+  "BangTIJE-0.13-0.bin",
+  "BangTIJE-0.13-1.bin",
+  "BangTIJE-0.13-2.bin",
+  "BangTIJE-0.13-3.bin",
+  "BangTIJE-0.13-4.bin",
+  "BangTIJE-0.13-5.bin",
+  "BangTIJE-0.13-6.bin",
+  "BangTIJE-0.13-7.bin",
+  "BangTIJE-0.13-8.bin"
  ],
- "cap": "958b8f2f2663fd79aafc97e5c2240ad15edb6f7f5e9326f2d04e744f3b26f521"
+ "cap": "aa2d9070a63508aca7bf1d50a222122887369eb65a1ff7bc93b44da7091f3de4"
 }
