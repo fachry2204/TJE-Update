@@ -1,0 +1,14 @@
+{
+ "nomor": 2,
+ "nama": "1.1",
+ "baru": [
+  "Nama pemain muncul langsung di kolom cari",
+  "Pemain banned bisa dipilih, dengan keterangannya",
+  "Setelan harga Premium Member"
+ ],
+ "ukuran": 8157924,
+ "sha256": "10cc329c8be496df15b562f033b66290c92cd94b21a7e77f1c582ecd978f725d",
+ "iv": "1c04bc39588d7d7ea5ffda2be5b43a23",
+ "berkas": "BangTIJE-CP-1.1.bin",
+ "tanda": "V6gkEOHbzv4hIpekFiK78d+B1BkxXBKFk9UHMc4svpyNUw+s44nBIm5qdOCe7W1mhHtyD0jJMSGNSCS5l/wGMEOm1BOj1XVlseQQGhUO/NBiohJBl7DBk73Yp2OKlq1eam6nsMR1GI8iA5atstp8l9KXCLt8RC0CGBhuIbuK6ou8EG9nWkqiBnoPj3eNPMkuLgGNyyEQJfqjWI8HUqzCFkMKKSIFAD+givVj4jRcgl69YVd9oquhqE4FIp+TkBdkvx/9ZezUgLyiQA8DaQ+oEZMzz8zOUDRQO+00gjaZgqFZpHhDVKxJ4fB3HcCuYf7WQtKzvuKQhJGJQNy/iiYfvg=="
+}
