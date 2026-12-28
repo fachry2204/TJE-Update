@@ -1,24 +1,26 @@
 {
- "nomor": 13,
- "nama": "0.13",
+ "nomor": 14,
+ "nama": "0.14",
  "baru": [
-  "Windows, Android, dan iOS tersambung ke server Bang TIJE",
-  "Pesan, hadiah uang, dan harga dari pengelola langsung masuk ke game",
-  "Nama, kota, dan kemajuan main terlihat pengelola game"
+  "Cerita awal baru: Bu Cindy langsung menyapa dan mengajari cara mengelola halte",
+  "Satu tukang satu pekerjaan, tambah tukang dengan Premium Member",
+  "Percepat pembangunan: bayar, atau gratis menonton iklan",
+  "HP lebih canggih: ramalan cuaca, peringatan banjir, dan peta Pantau Bus",
+  "Reklame LED baru, notif energi habis, dan menu yang lebih ringkas"
  ],
- "ukuran": 344827516,
- "sha256": "fd73e33238692f3b21e696c2b2ed86dbe721d3a7c86e64b43d4d312ef12d1fd8",
- "iv": "2bdbbf6ccc585a975acec1c3b90b1cba",
+ "ukuran": 344964712,
+ "sha256": "7d6c2bddc0d8080355787fcea85c47928187fbc9f1763fe33ca0f4c6943cc468",
+ "iv": "612891882d5381b3451c20e11975f65d",
  "berkas": [
-  "BangTIJE-0.13-0.bin",
-  "BangTIJE-0.13-1.bin",
-  "BangTIJE-0.13-2.bin",
-  "BangTIJE-0.13-3.bin",
-  "BangTIJE-0.13-4.bin",
-  "BangTIJE-0.13-5.bin",
-  "BangTIJE-0.13-6.bin",
-  "BangTIJE-0.13-7.bin",
-  "BangTIJE-0.13-8.bin"
+  "BangTIJE-0.14-0.bin",
+  "BangTIJE-0.14-1.bin",
+  "BangTIJE-0.14-2.bin",
+  "BangTIJE-0.14-3.bin",
+  "BangTIJE-0.14-4.bin",
+  "BangTIJE-0.14-5.bin",
+  "BangTIJE-0.14-6.bin",
+  "BangTIJE-0.14-7.bin",
+  "BangTIJE-0.14-8.bin"
  ],
- "cap": "aa2d9070a63508aca7bf1d50a222122887369eb65a1ff7bc93b44da7091f3de4"
+ "cap": "9eb1fd9d7b91e636bdfdf145193c7d58b6afa6a2bedd0f5c3fa3193600b94fcc"
 }

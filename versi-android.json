@@ -1,17 +1,19 @@
 {
- "nomor": 13,
- "nama": "0.13",
+ "nomor": 14,
+ "nama": "0.14",
  "baru": [
-  "Windows, Android, dan iOS tersambung ke server Bang TIJE",
-  "Pesan, hadiah uang, dan harga dari pengelola langsung masuk ke game",
-  "Nama, kota, dan kemajuan main terlihat pengelola game"
+  "Cerita awal baru: Bu Cindy langsung menyapa dan mengajari cara mengelola halte",
+  "Satu tukang satu pekerjaan, tambah tukang dengan Premium Member",
+  "Percepat pembangunan: bayar, atau gratis menonton iklan",
+  "HP lebih canggih: ramalan cuaca, peringatan banjir, dan peta Pantau Bus",
+  "Reklame LED baru, notif energi habis, dan menu yang lebih ringkas"
  ],
- "ukuran": 73061028,
- "sha256": "61832c96d84143f734de3e0370a8c75044e4731333209adae945910ef00208cc",
- "iv": "e0db8b55204adbd5fc1b24fff991adb6",
+ "ukuran": 73181152,
+ "sha256": "7c5b04a6eeec65400217ccf8c294525bcfd13285f202cb990d10c918ba512198",
+ "iv": "057c6a9fdb63dfe9883ef1c75c9a468a",
  "berkas": [
-  "BangTIJE-0.13-android-0.bin",
-  "BangTIJE-0.13-android-1.bin"
+  "BangTIJE-0.14-android-0.bin",
+  "BangTIJE-0.14-android-1.bin"
  ],
- "cap": "16a601657cf5435deaac5cb2b38edd201cf539d6908a1858369884b7417ea14a"
+ "cap": "538d45ba872e781e98ffd894eedb5ed6867d38dbd6f3f500b37840142ddd6a33"
 }
