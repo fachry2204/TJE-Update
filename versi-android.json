@@ -1,19 +1,19 @@
 {
- "nomor": 11,
- "nama": "0.11",
+ "nomor": 12,
+ "nama": "0.12",
  "baru": [
-  "Warna semua kendaraan kembali normal di Windows",
-  "Panel di layar tidak lagi tertinggal pudar",
-  "Tombol AKSI dan analog lebih kecil, daftar misi rapat di pojok kanan",
-  "Antrean penumpang per halte langsung terbuka",
-  "Misi bangun dan upgrade langsung membuka HP di bagian yang dituju"
+  "Pendaftaran pemain sebelum main pertama",
+  "Copet baru yang lebih nyata, khusus untuk copet",
+  "Kurir datang dua kali sehari dan menyapa",
+  "Misi stok selesai begitu barang dipesan",
+  "Stok kartu habis: penumpang menunggu dulu, lalu pulang"
  ],
- "ukuran": 72488128,
- "sha256": "66122516bde09aa7c51fec39b18472fbb17b3a8a102e1a90688a0ec0381a43e4",
- "iv": "82690411b243e598e007ad1c8467ed9c",
+ "ukuran": 73057228,
+ "sha256": "4fd748decb181e392ad708fcbee07666d4af95e900bc4a59b494574dca000208",
+ "iv": "82bd43acdcb2e6ff7de5542c615608a4",
  "berkas": [
-  "BangTIJE-0.11-android-0.bin",
-  "BangTIJE-0.11-android-1.bin"
+  "BangTIJE-0.12-android-0.bin",
+  "BangTIJE-0.12-android-1.bin"
  ],
- "cap": "24db032de2043374facbc11b3d02a5255de4aa4cc50aa95d7ae40eb1c954e733"
+ "cap": "566371fb2db129b36ab99219aea1acbc803a7243ade8975d9435638d08d5ced1"
 }
