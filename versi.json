@@ -1,23 +1,25 @@
 {
- "nomor": 9,
- "nama": "0.9",
+ "nomor": 10,
+ "nama": "0.10",
  "baru": [
-  "Peresmian halte: pejabat, polisi, Bos Besar, dan semua Tamu Istimewa hadir.",
-  "Preman baru yang mengamuk, dan copet yang bisa dikejar.",
-  "Update berikutnya langsung dari dalam game."
+  "Suara copet yang baru: saat beraksi, lolos, dan tertangkap.",
+  "Mesin tap, CCTV, speaker, dan halaman depan baru.",
+  "Halte, wajah orang, kontrakan, misi, dan stok diperbaiki.",
+  "Klik mouse untuk berjalan di komputer, dan analog di layar sentuh."
  ],
- "ukuran": 300109252,
- "sha256": "78d1dad6bff311918d04dd6e067c462674567d2347391e82a70d157f682ac037",
- "iv": "46b04ebcee63feedde0c337c843c44d6",
+ "ukuran": 374094440,
+ "sha256": "3f7b2e396024d28f355fe17ddc8874bef8d7a86eb0b5a05db62dc7bd6736bb35",
+ "iv": "02c09459408ac5ee8efdb6b8ed4e3652",
  "berkas": [
-  "BangTIJE-0.9-0.bin",
-  "BangTIJE-0.9-1.bin",
-  "BangTIJE-0.9-2.bin",
-  "BangTIJE-0.9-3.bin",
-  "BangTIJE-0.9-4.bin",
-  "BangTIJE-0.9-5.bin",
-  "BangTIJE-0.9-6.bin",
-  "BangTIJE-0.9-7.bin"
+  "BangTIJE-0.10-0.bin",
+  "BangTIJE-0.10-1.bin",
+  "BangTIJE-0.10-2.bin",
+  "BangTIJE-0.10-3.bin",
+  "BangTIJE-0.10-4.bin",
+  "BangTIJE-0.10-5.bin",
+  "BangTIJE-0.10-6.bin",
+  "BangTIJE-0.10-7.bin",
+  "BangTIJE-0.10-8.bin"
  ],
- "cap": "87cfe666f5e6648520a3d91fd98dbbeeda9ad27e1931d85794caab5252010e39"
+ "cap": "04baf3590712bec664c93e42c0a26a1aa5cbf9333999745a0fdb1c03df85d82e"
 }
