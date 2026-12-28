@@ -1,18 +1,19 @@
 {
- "nomor": 10,
- "nama": "0.10",
+ "nomor": 11,
+ "nama": "0.11",
  "baru": [
-  "Suara copet yang baru: saat beraksi, lolos, dan tertangkap.",
-  "Mesin tap, CCTV, speaker, dan halaman depan baru.",
-  "Halte, wajah orang, kontrakan, misi, dan stok diperbaiki.",
-  "Klik mouse untuk berjalan di komputer, dan analog di layar sentuh."
+  "Warna semua kendaraan kembali normal di Windows",
+  "Panel di layar tidak lagi tertinggal pudar",
+  "Tombol AKSI dan analog lebih kecil, daftar misi rapat di pojok kanan",
+  "Antrean penumpang per halte langsung terbuka",
+  "Misi bangun dan upgrade langsung membuka HP di bagian yang dituju"
  ],
- "ukuran": 72392948,
- "sha256": "852b6249892aa4f8ec77adebaf065f3986697032b15a0463ed9a483012869f3e",
- "iv": "f807608bc4e3b239623a8bfa2a7aa7fa",
+ "ukuran": 72488128,
+ "sha256": "66122516bde09aa7c51fec39b18472fbb17b3a8a102e1a90688a0ec0381a43e4",
+ "iv": "82690411b243e598e007ad1c8467ed9c",
  "berkas": [
-  "BangTIJE-0.10-android-0.bin",
-  "BangTIJE-0.10-android-1.bin"
+  "BangTIJE-0.11-android-0.bin",
+  "BangTIJE-0.11-android-1.bin"
  ],
- "cap": "5aba70a6f39165204fb54415ce3e68e87d65180bfb877c506689e5ac7e01d828"
+ "cap": "24db032de2043374facbc11b3d02a5255de4aa4cc50aa95d7ae40eb1c954e733"
 }

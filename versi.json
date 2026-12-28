@@ -1,25 +1,26 @@
 {
- "nomor": 10,
- "nama": "0.10",
+ "nomor": 11,
+ "nama": "0.11",
  "baru": [
-  "Suara copet yang baru: saat beraksi, lolos, dan tertangkap.",
-  "Mesin tap, CCTV, speaker, dan halaman depan baru.",
-  "Halte, wajah orang, kontrakan, misi, dan stok diperbaiki.",
-  "Klik mouse untuk berjalan di komputer, dan analog di layar sentuh."
+  "Warna semua kendaraan kembali normal di Windows",
+  "Panel di layar tidak lagi tertinggal pudar",
+  "Tombol AKSI dan analog lebih kecil, daftar misi rapat di pojok kanan",
+  "Antrean penumpang per halte langsung terbuka",
+  "Misi bangun dan upgrade langsung membuka HP di bagian yang dituju"
  ],
- "ukuran": 374094440,
- "sha256": "3f7b2e396024d28f355fe17ddc8874bef8d7a86eb0b5a05db62dc7bd6736bb35",
- "iv": "02c09459408ac5ee8efdb6b8ed4e3652",
+ "ukuran": 342903944,
+ "sha256": "3fdf573921f75cf2e66797277fcd1e65c330631c86c4dd39bcdeff86ef84b53f",
+ "iv": "70801ae13378de12fd7ea64d31b75821",
  "berkas": [
-  "BangTIJE-0.10-0.bin",
-  "BangTIJE-0.10-1.bin",
-  "BangTIJE-0.10-2.bin",
-  "BangTIJE-0.10-3.bin",
-  "BangTIJE-0.10-4.bin",
-  "BangTIJE-0.10-5.bin",
-  "BangTIJE-0.10-6.bin",
-  "BangTIJE-0.10-7.bin",
-  "BangTIJE-0.10-8.bin"
+  "BangTIJE-0.11-0.bin",
+  "BangTIJE-0.11-1.bin",
+  "BangTIJE-0.11-2.bin",
+  "BangTIJE-0.11-3.bin",
+  "BangTIJE-0.11-4.bin",
+  "BangTIJE-0.11-5.bin",
+  "BangTIJE-0.11-6.bin",
+  "BangTIJE-0.11-7.bin",
+  "BangTIJE-0.11-8.bin"
  ],
- "cap": "04baf3590712bec664c93e42c0a26a1aa5cbf9333999745a0fdb1c03df85d82e"
+ "cap": "447ac320e34e02458c59d669ef171c9007cb0718eaa980c80aeec35dd8739faa"
 }
