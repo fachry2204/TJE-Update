@@ -1,19 +1,18 @@
 {
- "nomor": 14,
- "nama": "0.14",
+ "nomor": 15,
+ "nama": "0.15",
  "baru": [
-  "Cerita awal baru: Bu Cindy langsung menyapa dan mengajari cara mengelola halte",
-  "Satu tukang satu pekerjaan, tambah tukang dengan Premium Member",
-  "Percepat pembangunan: bayar, atau gratis menonton iklan",
-  "HP lebih canggih: ramalan cuaca, peringatan banjir, dan peta Pantau Bus",
-  "Reklame LED baru, notif energi habis, dan menu yang lebih ringkas"
+  "Tutorial main baru: Bu Cindy mengajari langkah demi langkah, dari jalan sampai rekrut pegawai",
+  "Penumpang naik ramai-ramai, dua bus dan dua antrean di Halte Utama",
+  "Bus besar dan bus gandeng membuka pintu depan dan belakang",
+  "Halte Utama 2 dibuka setelah Halte Utama 1 dan fasilitasnya level penuh"
  ],
- "ukuran": 73181152,
- "sha256": "7c5b04a6eeec65400217ccf8c294525bcfd13285f202cb990d10c918ba512198",
- "iv": "057c6a9fdb63dfe9883ef1c75c9a468a",
+ "ukuran": 75131272,
+ "sha256": "8384d7379723330390c435159087f0f2d20926b6560479fe58dfe75ae93a8ddf",
+ "iv": "27d5ec7f23dbbee05b5ea019db0e9d4f",
  "berkas": [
-  "BangTIJE-0.14-android-0.bin",
-  "BangTIJE-0.14-android-1.bin"
+  "BangTIJE-0.15-android-0.bin",
+  "BangTIJE-0.15-android-1.bin"
  ],
- "cap": "538d45ba872e781e98ffd894eedb5ed6867d38dbd6f3f500b37840142ddd6a33"
+ "cap": "7be4d8e03783295b852b62b1b2689719a9bff3d815ce8170d7c18c837cd250a4"
 }

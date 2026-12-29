@@ -1,26 +1,25 @@
 {
- "nomor": 14,
- "nama": "0.14",
+ "nomor": 15,
+ "nama": "0.15",
  "baru": [
-  "Cerita awal baru: Bu Cindy langsung menyapa dan mengajari cara mengelola halte",
-  "Satu tukang satu pekerjaan, tambah tukang dengan Premium Member",
-  "Percepat pembangunan: bayar, atau gratis menonton iklan",
-  "HP lebih canggih: ramalan cuaca, peringatan banjir, dan peta Pantau Bus",
-  "Reklame LED baru, notif energi habis, dan menu yang lebih ringkas"
+  "Tutorial main baru: Bu Cindy mengajari langkah demi langkah, dari jalan sampai rekrut pegawai",
+  "Penumpang naik ramai-ramai, dua bus dan dua antrean di Halte Utama",
+  "Bus besar dan bus gandeng membuka pintu depan dan belakang",
+  "Halte Utama 2 dibuka setelah Halte Utama 1 dan fasilitasnya level penuh"
  ],
- "ukuran": 344964712,
- "sha256": "7d6c2bddc0d8080355787fcea85c47928187fbc9f1763fe33ca0f4c6943cc468",
- "iv": "612891882d5381b3451c20e11975f65d",
+ "ukuran": 348059472,
+ "sha256": "029f45d9bddf7636eaef58cf0a043ff16bf2bbe1cd7b30618bc3df121f1534fc",
+ "iv": "e38c4ce9687d5f3fb8de5556d38f2ca2",
  "berkas": [
-  "BangTIJE-0.14-0.bin",
-  "BangTIJE-0.14-1.bin",
-  "BangTIJE-0.14-2.bin",
-  "BangTIJE-0.14-3.bin",
-  "BangTIJE-0.14-4.bin",
-  "BangTIJE-0.14-5.bin",
-  "BangTIJE-0.14-6.bin",
-  "BangTIJE-0.14-7.bin",
-  "BangTIJE-0.14-8.bin"
+  "BangTIJE-0.15-0.bin",
+  "BangTIJE-0.15-1.bin",
+  "BangTIJE-0.15-2.bin",
+  "BangTIJE-0.15-3.bin",
+  "BangTIJE-0.15-4.bin",
+  "BangTIJE-0.15-5.bin",
+  "BangTIJE-0.15-6.bin",
+  "BangTIJE-0.15-7.bin",
+  "BangTIJE-0.15-8.bin"
  ],
- "cap": "9eb1fd9d7b91e636bdfdf145193c7d58b6afa6a2bedd0f5c3fa3193600b94fcc"
+ "cap": "632b3c0a7284178221a64492a0b42fdc185228d82c07cbaf24fee47cbef365a6"
 }
