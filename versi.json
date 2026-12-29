@@ -1,25 +1,23 @@
 {
- "nomor": 15,
- "nama": "0.15",
+ "nomor": 16,
+ "nama": "0.16",
  "baru": [
-  "Tutorial main baru: Bu Cindy mengajari langkah demi langkah, dari jalan sampai rekrut pegawai",
-  "Penumpang naik ramai-ramai, dua bus dan dua antrean di Halte Utama",
-  "Bus besar dan bus gandeng membuka pintu depan dan belakang",
-  "Halte Utama 2 dibuka setelah Halte Utama 1 dan fasilitasnya level penuh"
+  "Kartu tutorial tidak lagi memanjang sampai bawah layar",
+  "Motor petualang baru terparkir di depan Warkop 58"
  ],
- "ukuran": 348059472,
- "sha256": "029f45d9bddf7636eaef58cf0a043ff16bf2bbe1cd7b30618bc3df121f1534fc",
- "iv": "e38c4ce9687d5f3fb8de5556d38f2ca2",
+ "ukuran": 349648324,
+ "sha256": "bf4513ffea3d063259b2955dc5d32264ab6581a99cf615f2cfee9d2f9d12aeb0",
+ "iv": "e57d2bb214aeccc89f6534f84179123a",
  "berkas": [
-  "BangTIJE-0.15-0.bin",
-  "BangTIJE-0.15-1.bin",
-  "BangTIJE-0.15-2.bin",
-  "BangTIJE-0.15-3.bin",
-  "BangTIJE-0.15-4.bin",
-  "BangTIJE-0.15-5.bin",
-  "BangTIJE-0.15-6.bin",
-  "BangTIJE-0.15-7.bin",
-  "BangTIJE-0.15-8.bin"
+  "BangTIJE-0.16-0.bin",
+  "BangTIJE-0.16-1.bin",
+  "BangTIJE-0.16-2.bin",
+  "BangTIJE-0.16-3.bin",
+  "BangTIJE-0.16-4.bin",
+  "BangTIJE-0.16-5.bin",
+  "BangTIJE-0.16-6.bin",
+  "BangTIJE-0.16-7.bin",
+  "BangTIJE-0.16-8.bin"
  ],
- "cap": "632b3c0a7284178221a64492a0b42fdc185228d82c07cbaf24fee47cbef365a6"
+ "cap": "a8875097165fc31d2e7f080139ab4e1e1a4a7ba2bf119e63812a85aa4266ea24"
 }

@@ -1,18 +1,16 @@
 {
- "nomor": 15,
- "nama": "0.15",
+ "nomor": 16,
+ "nama": "0.16",
  "baru": [
-  "Tutorial main baru: Bu Cindy mengajari langkah demi langkah, dari jalan sampai rekrut pegawai",
-  "Penumpang naik ramai-ramai, dua bus dan dua antrean di Halte Utama",
-  "Bus besar dan bus gandeng membuka pintu depan dan belakang",
-  "Halte Utama 2 dibuka setelah Halte Utama 1 dan fasilitasnya level penuh"
+  "Kartu tutorial tidak lagi memanjang sampai bawah layar",
+  "Motor petualang baru terparkir di depan Warkop 58"
  ],
- "ukuran": 75131272,
- "sha256": "8384d7379723330390c435159087f0f2d20926b6560479fe58dfe75ae93a8ddf",
- "iv": "27d5ec7f23dbbee05b5ea019db0e9d4f",
+ "ukuran": 75609100,
+ "sha256": "d0751eb27b3c75af458e3ea236359bdcdf68f8f89a1874dd1b91d8a501c8b254",
+ "iv": "d4b542781a4304fb84f328896670580f",
  "berkas": [
-  "BangTIJE-0.15-android-0.bin",
-  "BangTIJE-0.15-android-1.bin"
+  "BangTIJE-0.16-android-0.bin",
+  "BangTIJE-0.16-android-1.bin"
  ],
- "cap": "7be4d8e03783295b852b62b1b2689719a9bff3d815ce8170d7c18c837cd250a4"
+ "cap": "be1267a0aa5ee46647607f595d6584b7ebce017d91227e9c2002a27d274f2d6a"
 }
