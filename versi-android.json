@@ -1,16 +1,19 @@
 {
- "nomor": 16,
- "nama": "0.16",
+ "nomor": 17,
+ "nama": "0.17",
  "baru": [
-  "Kartu tutorial tidak lagi memanjang sampai bawah layar",
-  "Motor petualang baru terparkir di depan Warkop 58"
+  "Motor petualang di depan Warkop 58 dibuat jauh lebih nyata dan parkir menyerong",
+  "Warna siang, sore, dan malam lebih hidup",
+  "Di HP: tulisan dan tombol jauh lebih besar, HP pindah ke kanan tombol AKSI",
+  "Kalau ada versi baru, muncul jendela update yang wajib dipasang",
+  "Bus malam sekarang juga berhenti di Halte Utama 2 setelah jam 22.00"
  ],
- "ukuran": 75609100,
- "sha256": "d0751eb27b3c75af458e3ea236359bdcdf68f8f89a1874dd1b91d8a501c8b254",
- "iv": "d4b542781a4304fb84f328896670580f",
+ "ukuran": 76884200,
+ "sha256": "6d73d9a4b21c05b875b052a72baaa367c4bcafe1755c69d94808b618f9c31e4a",
+ "iv": "940701f7efea64ccedd7118a7b2325f9",
  "berkas": [
-  "BangTIJE-0.16-android-0.bin",
-  "BangTIJE-0.16-android-1.bin"
+  "BangTIJE-0.17-android-0.bin",
+  "BangTIJE-0.17-android-1.bin"
  ],
- "cap": "be1267a0aa5ee46647607f595d6584b7ebce017d91227e9c2002a27d274f2d6a"
+ "cap": "c2eb9a707253a9b747de51a72e40cf290c7ab4b9bd265b797914eee48a56bb41"
 }
